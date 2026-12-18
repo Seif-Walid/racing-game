@@ -4,11 +4,7 @@ Two-player racing game in Java (JavaFX). Programming II project.
 
 ## Run
 
-Open the folder in NetBeans (it is a Maven project) and press Run, or from a terminal:
-
-```bash
-mvn javafx:run
-```
+Open the folder in NetBeans and press Run.
 
 ## Controls
 
