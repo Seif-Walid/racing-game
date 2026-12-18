@@ -14,6 +14,7 @@ public class Collisions {
             car.setPosition(oldX, oldY);
             car.stop();
         }
+        car.setOffRoad(!track.isOnRoad(car.getBounds()));
         touchObjects(car, track);
     }
 
