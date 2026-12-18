@@ -1,14 +1,13 @@
-
 package com.racing.vehicle;
 
 public class Truck extends Vehicle {
 
     public Truck() {
-        super("Truck", 200, 80, 2.0);
+        super("Truck", 230, 110, 2.4, 16);
     }
 
     @Override
     public void hitObstacle() {
-        setSpeed(getSpeed() * 0.9);
+        setSpeed(getSpeed() * 0.85);
     }
 }
