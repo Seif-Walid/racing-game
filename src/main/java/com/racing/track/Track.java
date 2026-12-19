@@ -40,7 +40,7 @@ public class Track {
                 centerLine.add(new double[] { curve(p0[0], p1[0], p2[0], p3[0], t), curve(p0[1], p1[1], p2[1], p3[1], t) });
             }
         }
-        for (int corner = 2; corner < CORNERS.length; corner++) {
+        for (int corner : new int[] { 3, 7, 10, 14, 18, 21 }) {
             double[] p = centerLine.get(corner * STEPS);
             checkpoints.add(new Rectangle2D(p[0] - HALF, p[1] - HALF, ROAD_WIDTH, ROAD_WIDTH));
         }

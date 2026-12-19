@@ -108,9 +108,7 @@ public abstract class Vehicle {
         y += vy * dt;
     }
 
-    public void hitObstacle() {
-        slowDown(0.5);
-    }
+    public abstract void hitObstacle();
 
     public void boost(double seconds) {
         boostTime = Math.max(boostTime, seconds);
